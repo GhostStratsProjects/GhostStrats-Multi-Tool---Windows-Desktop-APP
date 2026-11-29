@@ -1,1243 +1,783 @@
-# GhostStrats Multi Tool
-## GhostStrats Multi Tool — The Evolution of GS USB Runner
+# GhostStrats Multi Tool V1.2
 
-**Free Windows Desktop Cybersecurity, Privacy, Scripting, Intelligence, and Preparedness Tools**
+### Cybersecurity | Intelligence | Privacy | Digital Forensics | Survival | Local AI
 
-**GhostStrats | Safety is an Illusion.**
+**18 integrated tools. One powerful desktop workstation. Completely free.**
 
----
+GhostStrats Multi Tool is an independent software project designed to bring cybersecurity, defensive security, digital forensics, open-source intelligence, privacy, automation, artificial intelligence and emergency preparedness into one centralized desktop application.
 
-## How It Started
-
-GS Multi Tool is the evolution of **GS USB Runner**.
-
-What originally started as a software-based HID scripting tool has grown into something much bigger.
-
-In the beginning, GS USB Runner was designed around the idea of making software-based HID scripting more accessible. Over time, I continued developing it, adding new capabilities, utilities, learning resources, and custom tools until it evolved into an entire collection of applications.
-
-Then GitHub suspended my account.
-
-I could have let that setback discourage me, but instead, I decided to take everything I had learned and push the project further.
-
-**Instead of being bitter, I chose to become better.**
-
-Rather than simply rebuilding GS USB Runner the way it was, I decided to rethink the entire platform.
-
-The result is **GhostStrats Multi Tool**, a dedicated Windows desktop application that brings together the tools, features, and capabilities I have been developing for the community.
-
-This new version represents a major step forward.
-
-Instead of requiring a USB flash drive, everything is organized inside a proper Windows application with a dedicated installer, desktop shortcuts, application management, an uninstaller, and an improved user interface.
-
-Running the application directly from a computer's internal storage has also provided noticeable performance improvements compared with running the entire collection from a flash drive.
-
-The software has been designed to feel more professional, remain easier to maintain, and provide a more consistent experience.
-
-Although this new installation system may help reduce some of the issues associated with portable executables, no software can guarantee that antivirus products will never flag an unfamiliar application.
-
-Most importantly, my original goal has not changed.
-
-**I want to provide free, useful tools to the community.**
-
-Whether you are interested in cybersecurity, scripting, networking, privacy, OSINT, emergency preparedness, or simply learning something new, I hope this software provides something useful.
-
-There is no paid subscription required to use the GhostStrats tools included in this release.
-
-Eventually, I would like to make the entire GhostStrats Multi Tool available for Linux. For now, the main application is designed for Windows 10 and Windows 11.
-
-GS Local Chat already has a separate Linux Mint edition that can communicate with the Windows version.
-
-This project will continue to evolve through development, testing, community feedback, and new ideas.
-
-Thank you to everyone who has supported GhostStrats, tested previous versions, reported problems, and helped turn a simple HID tool into what it is today.
-
-**Welcome to GhostStrats Multi Tool.**
-
-*Safety is an Illusion.*
+Powered by separate Go-based engines, GhostStrats provides an accessible collection of tools without requiring Python, mandatory cloud accounts or paid subscriptions for its core functionality.
 
 ---
 
-# What Is GhostStrats Multi Tool?
+## What's New in V1.2
 
-GhostStrats Multi Tool is a Windows desktop software platform that combines several cybersecurity, privacy, intelligence, automation, and educational utilities into one organized application.
+This release significantly expands the capabilities of GhostStrats Multi Tool while preserving the original desktop experience.
 
-Instead of downloading and managing numerous individual programs, users can access the available GhostStrats tools through a centralized dashboard.
+- GS Sentinel Defensive Workstation
+- GS Local AI Terminal Edition
+- GS Password Manager
+- GS War Drive Trophy Room
+- Redesigned Custom Tools interface
+- Improved application shutdown management
+- Improved AI engine resource management
+- Unified application installation
+- Installer stability improvements
+- Windows registration conflict corrections
+- Improved companion application management
+- Original GhostStrats branding and desktop interface preserved
 
-The application uses a combination of Go-powered software engines, Windows utilities, local web interfaces, and custom GS scripting features.
-
-The current desktop package includes **14 Custom Tools**, along with the built-in scripting and monitoring system.
-
-### Main Features
-
-- Main Go Engine and HID Go Engine
-- GS Script Editor
-- GS HID Script Builder
-- GS Script Guide
-- Standalone Windows executable creation
-- Quick Toolbar
-- Quick Launch
-- Custom Tools library
-- Live System Monitor
-- Local storage and hardware information
-- Windows system diagnostics
-- GS Local Chat
-- Privacy and cybersecurity education tools
-- Open-source intelligence research utilities
-- Offline emergency-preparedness resources
-- Customizable GhostStrats themes
-- Windows desktop installer and uninstaller
-
-The application uses a black, charcoal, and deep-purple futuristic command-center interface built around the GhostStrats branding.
+All 18 tools are accessible through the main application.
 
 ---
 
-# System Requirements
+## Included Tools
 
-### Supported Operating Systems
+### 01 — GS Digital Shadow Recon (D.S.R)
 
-- Windows 10 — 64-bit
-- Windows 11 — 64-bit
+An offline digital reconnaissance and risk analysis workstation designed to analyze previously collected wireless device observations and recorded routes.
 
-### Recommended
+Features:
 
-- A modern Intel or AMD 64-bit processor
-- At least 8 GB of RAM
-- Internal SSD storage
-- Microsoft Edge, Google Chrome, or another compatible modern browser
-- Available disk space for the installer, extracted companion tools, scripts, and saved files
+- Wireless observation file analysis
+- Recurring device identification
+- Suspicious pattern analysis
+- Device categorization
+- Risk assessment
+- Known-device management
+- Route comparison
+- Privacy-focused processing
+- Interactive reconnaissance visualization
 
-Some utilities require Windows administrator permissions or compatible Wi-Fi/Bluetooth hardware.
+GS D.S.R is designed for retrospective analysis rather than live surveillance. Recurring wireless observations are not definitive evidence that someone is being followed.
 
-An internet connection is needed for tools that retrieve current online information. Offline utilities and local features can operate without internet access where supported.
+**Understand your digital surroundings.**
 
-**The full GhostStrats Multi Tool is currently Windows-only.**
+### 02 — GS Intel
 
----
+A centralized intelligence workstation designed to provide access to publicly available information and important global developments.
 
-# Downloading and Installing
+Features:
 
-The application is distributed as a Windows installer rather than a USB-based launcher.
-
-### Main Installer
-
-`GhostStrats-Multi-Tool-Desktop-Installer-Latest.exe`
-
-### Source Files
-
-`GhostStrats-Multi-Tool-Desktop-Source-Latest.zip`
-
-Download the latest installer from the project's official release or download location.
-
-### Installation Instructions
-
-1. Download the Windows installer.
-2. Close any previous running versions of GhostStrats Multi Tool.
-3. Run the installer.
-4. Follow the installation wizard.
-5. Select the installation directory.
-6. Choose whether to create a desktop shortcut.
-7. Complete the installation.
-8. Launch GhostStrats Multi Tool from the desktop or Windows Start Menu.
-
-The installer registers the application with Windows so it can be managed through the normal installed-applications interface.
-
-### Default Installation Location
-
-`%LOCALAPPDATA%\Programs\GhostStrats\Multi Tool`
-
-### Application Workspace
-
-`%LOCALAPPDATA%\GhostStrats\MultiTool`
-
-The workspace stores application files such as scripts, settings, themes, locally prepared tools, and logs as required.
-
-### Uninstalling
-
-Open:
-
-**Windows Settings → Apps → Installed apps**
-
-Find GhostStrats Multi Tool and select **Uninstall**.
-
-You can also use:
-
-**Control Panel → Programs and Features**
-
-The uninstaller is designed to remove the installed application without automatically deleting your saved workspace.
-
-### Windows Security Notice
-
-The installer is currently unsigned.
-
-Windows Defender SmartScreen or other antivirus products may display warnings associated with an unfamiliar publisher or executable.
-
-A proper installer does not guarantee that security products will trust every bundled program.
-
-Verify the installer source and checksum before use. Never disable security protections simply to bypass an unexpected warning.
-
----
-
-# Understanding the Go Engines
-
-One of the important foundations of GhostStrats Multi Tool is its use of the **Go programming language**.
-
-Go is a compiled programming language that can create efficient standalone applications.
-
-GhostStrats Multi Tool uses Go-based components to coordinate the application, manage compatible tools, provide local services, and support scripting-related functionality.
-
-The application incorporates two primary engine components.
-
-## Main Go Engine
-
-The Main Go Engine is responsible for much of the core application functionality.
-
-It coordinates communication between the Windows application and the local dashboard interface.
-
-Its responsibilities include supporting:
-
-- Local application services
-- Tool launching and process coordination
-- Script execution requests
-- Application resource management
-- Dashboard communication
-- Local APIs and service responses
-- Supported system information requests
-
-When you launch GhostStrats Multi Tool, the main application starts the necessary services and makes the dashboard available through your browser.
-
-Although the interface is displayed in a browser, the main application itself is running locally on your Windows computer.
-
-This does not require the dashboard to be hosted on a public website.
-
-## HID Go Engine
-
-The HID Go Engine supports the HID scripting and automation features inherited from the original GS USB Runner project.
-
-HID stands for Human Interface Device.
-
-Examples of HID devices include keyboards and mice.
-
-The HID-related scripting tools are designed to help users learn about keyboard input automation, scripted commands, and supported execution methods.
-
-The HID engine works alongside the main application, providing functionality for supported scripting tasks.
-
-**Scripts should only be executed on computers you own or are explicitly authorized to use.**
-
----
-
-# System Monitor — Engines and Storage
-
-GhostStrats Multi Tool includes a live monitoring dashboard showing available hardware information and system performance.
-
-## Hardware Identification
-
-The System Monitor attempts to identify:
-
-- Laptop or desktop form factor
-- Computer manufacturer
-- Device model
-- Processor
-- Windows operating system
-
-A futuristic hardware visualization displays the detected computer type, including GhostStrats branding.
-
-## Main Go Engine Monitoring
-
-Displays available information about the primary application engine, including its status, CPU usage, and memory consumption.
-
-## HID Go Engine Monitoring
-
-Displays the HID engine's reported status and resource readings when available.
-
-The HID engine may appear in standby when not in use.
-
-## CPU Monitoring
-
-Shows system CPU utilization and recent performance samples.
-
-## RAM Monitoring
-
-Displays current system memory consumption and available memory figures.
-
-## Local Storage
-
-Shows information about the Windows storage volume containing the GhostStrats workspace, including:
-
-- Drive letter
-- Total capacity
-- Used storage
-- Available space
-- Storage utilization percentage
-
-Storage figures describe the Windows volume, not just the size of GhostStrats Multi Tool itself.
-
-## Status Indicators
-
-The dashboard can show statuses such as:
-
-**ONLINE** — The relevant component is reporting normally.
-
-**STANDBY** — A component is available but may not currently be running an active operation.
-
-**OFFLINE** — The requested service or measurement is not currently available.
-
-**UNKNOWN** — The dashboard cannot confirm the component's current status.
-
-An offline indicator does not automatically mean your computer has malfunctioned.
-
----
-
-# GS Scripting Language
-
-The GS scripting language is one of the original foundations of the GhostStrats project.
-
-It is designed to provide a readable, command-based method of scripting supported keyboard and Windows actions.
-
-Instead of requiring users to write a complete program in a traditional programming language, GS scripting uses simpler commands and instructions.
-
-The built-in **GS Script Guide** documents the supported syntax.
-
-## Example GS Script
-
-This simple example opens the Windows Run dialog and types a message without executing it:
-
-`# Opens Windows Run and types a message`
-
-`PRESS WINDOWS + R`
-
-`WAIT 1200 MILLISECONDS`
-
-`TYPE "Hello from GhostStrats Multi Tool"`
-
-### Understanding the Commands
-
-**PRESS** — Sends a supported keyboard key or combination.
-
-**WAIT** — Pauses script execution for the specified duration.
-
-**TYPE** — Types the specified text.
-
-The purpose of the scripting system is to make basic automation concepts more approachable and allow users to experiment within an authorized environment.
-
----
-
-# GS Script Editor
-
-The GS Script Editor is the main environment for creating, editing, reviewing, saving, and executing GS scripts.
-
-### Main Features
-
-- Script editing
-- Syntax highlighting
-- Built-in examples
-- Script saving
-- Script execution
-- Stop controls
-- Command reference
-- Standalone Windows executable creation
-
-## Creating a Script
-
-1. Open GS Script Editor.
-2. Select a new script or load an existing one.
-3. Write your commands.
-4. Review the script using the GS Script Guide.
-5. Save your script.
-6. Execute it when you are ready.
-
-Use the **Stop** button to interrupt supported running execution.
-
-## Creating a Standalone Executable
-
-GhostStrats Multi Tool also allows supported GS scripts to be converted into standalone Windows executable files.
-
-This allows a saved script to be distributed or run separately from the main editing interface.
-
-### How to Create an EXE
-
-1. Open the GS Script Editor.
-2. Write or load your script.
-3. Select **Create Executable**.
-4. Enter the desired executable filename.
-5. Select **Prepare Executable**.
-6. Allow the application to build and validate the executable.
-7. Once it reports that the executable is ready, click **Save Executable**.
-8. Choose the destination folder in the save window.
-9. Save the completed `.exe` file.
-
-You can save the executable to your Desktop, Documents folder, or another available location.
-
-### Saving to a USB Flash Drive
-
-To save a script executable to a flash drive:
-
-1. Connect your flash drive.
-2. Prepare the executable.
-3. Select Save Executable.
-4. In the save window, open **This PC**.
-5. Select your flash drive.
-6. Save the executable.
-
-The flash drive is simply the destination for the file.
-
-**The executable does not automatically run when the flash drive is inserted.**
-
-It must be deliberately opened by the user.
-
-Review scripts before sharing or executing them.
-
----
-
-# GS HID Script Builder
-
-The GS HID Script Builder provides additional tools for creating and learning about HID-style scripting.
-
-It is intended to help users understand how keyboard automation commands are structured and how supported script formats can be converted.
-
-Depending on the selected workflow, available features include:
-
-- HID script creation
-- Script previews
-- Supported command conversions
-- DuckyScript-related learning features
-- Script editing
-- Explicit execution controls
-
-Nothing should execute simply because a user opens the builder.
-
-Users should review the generated instructions before running any script.
-
----
-
-# Quick Toolbar
-
-The Quick Toolbar provides convenient access to frequently used tools.
-
-Instead of repeatedly navigating through the complete Custom Tools library, you can keep preferred tools and shortcuts within reach.
-
-The toolbar works alongside the main desktop dashboard.
-
-## Quick Launch
-
-Quick Launch provides access to supported script examples and frequently used actions.
-
-Select an example to run it deliberately through the appropriate script engine.
-
-Some examples may require additional confirmation when they could change the system or interrupt a running session.
-
----
-
-# Custom Tools — Complete Library
-
-GhostStrats Multi Tool currently includes **14 Custom Tools** covering networking, privacy, intelligence gathering, preparedness, scripting-related research, and educational simulations.
-
-Open **Custom Tools** from the dashboard to view the available applications.
-
-Compatible browser-based utilities are designed to open in browser tabs. Native Windows applications may open in their own windows.
-
-Some tools include a Stop button for terminating their associated service.
-
----
-
-## 1. GS Digital Shadow Recon (GS D.S.R)
-
-**Category: Offline Analysis / Wireless Intelligence**
-
-GS Digital Shadow Recon is designed to analyze previously collected wireless observations.
-
-Its primary purpose is to help identify patterns within recorded Wi-Fi, Bluetooth, and GPS information.
-
-Unlike a live wireless scanner, GS D.S.R is designed around **post-collection analysis**.
-
-You first collect data using compatible equipment or logging tools, then import the recording into GS D.S.R for review.
-
-### Features
-
-- Import supported wireless observation records
-- Analyze Wi-Fi and Bluetooth detections
-- Review recorded GPS routes
-- Identify repeatedly observed devices
-- Examine possible co-travel patterns
-- Review suspicious or unusual observations
-- Examine category hints for wireless devices
-- Review possible vehicle, tracker, drone, camera, and audio-device indicators
-- Clear an analysis session using Burn Session
-
-### How to Use
-
-Open GS D.S.R from Custom Tools and import a compatible recording.
-
-The application analyzes the available information and presents observations for review.
-
-You can inspect flagged entries to understand why they were highlighted.
-
-**Important:** A flagged wireless device is not proof that someone is following or monitoring you.
-
-Device names can be misleading or spoofed, identifiers can change, and recorded signal information can be incomplete.
-
-GS D.S.R provides investigative observations and possible patterns, not confirmed device attribution or proof of surveillance.
-
----
-
-## 2. GS Intel
-
-**Category: Cyber Intelligence / World Intelligence**
-
-GS Intel is an on-demand intelligence briefing application.
-
-It is designed to help users review public information about important events and developments without constantly monitoring numerous individual websites.
-
-Rather than running as an always-on surveillance service, GS Intel retrieves information when the user requests a briefing.
-
-### Features
-
+- World intelligence
 - Cybersecurity intelligence
-- World events and developments
-- Public emergency information
-- Interactive visual map
-- Topic Search
-- Official Alerts
-- Security vulnerability information
-- Public-source intelligence briefings
-- Links to original sources
-- Demonstration data for testing
+- Official emergency alerts
+- Global intelligence visualization
+- Vulnerability intelligence
+- Topic-based research
+- Intelligence filtering
+- News source references
 
-### How to Use
+GS Intel provides access to public intelligence sources without requiring paid intelligence subscriptions.
 
-1. Launch GS Intel.
-2. Select your preferred intelligence category.
-3. Generate a briefing.
-4. Review the collected results.
-5. Use Topic Search to investigate a specific subject.
-6. Open original publisher links for additional information.
+**Stay informed in an unpredictable world.**
 
-GS Intel uses supported publicly available sources.
+### 03 — GS Survival
 
-Some capabilities require an internet connection.
+A digital preparedness and emergency reference workstation designed to help users develop practical survival knowledge.
 
-**GS Intel is not an official emergency alert receiver, guaranteed real-time warning service, or replacement for government emergency notifications.**
+Features:
 
----
+- Emergency preparedness
+- Water and food resources
+- Survival reference guides
+- Off-grid communications
+- Emergency communication resources
+- Meshtastic educational resources
+- Offline information
+- Disaster preparedness
 
-## 3. GS Survival / GS Disaster Ready
+**Prepare before preparation becomes a necessity.**
 
-**Category: Emergency Preparedness / Offline Information**
+### 04 — GS Dark Web
 
-GS Survival is an emergency-preparedness learning and reference application.
+A dedicated educational resource for understanding the Tor network, online anonymity and privacy-conscious browsing.
 
-It contains information intended to help individuals prepare for emergencies, understand essential survival concepts, and organize preparedness resources.
+Features:
 
-The focus is on making useful reference material available even when internet access is unavailable.
-
-### Topics Include
-
-- Power outages and blackouts
-- Severe weather
-- Communications outages
-- Emergency planning
-- Drinking-water collection and purification
-- Food storage
-- Growing food
-- Emergency supplies
-- Evacuation planning
-- Radio communications
-- Off-grid communication concepts
-- LoRa and Meshtastic
-- Nuclear emergency preparedness
-- General disaster-response guidance
-
-### How to Use
-
-Launch GS Survival and browse the available categories or use the search function to locate information.
-
-Review the guides before an emergency so you understand which instructions and supplies are relevant to your situation.
-
-Some library material can be expanded using optional saved documents and content packs.
-
-Radio frequency references are educational information, not a live radio receiver.
-
-Always follow current local emergency instructions and official public-safety guidance.
-
----
-
-## 4. GS Dark Web
-
-**Category: Privacy Education / Online Safety**
-
-GS Dark Web is an educational privacy and resource center.
-
-It introduces users to technologies and software commonly discussed in connection with privacy, anonymous networks, and safer information sharing.
-
-### Topics and Resources
-
-- Tor Browser
-- Tails
-- OnionShare
-- Onion services
-- Privacy fundamentals
-- Security considerations
-- Curated educational resources
-- Saved bookmarks and resource links
-
-### How to Use
-
-Open GS Dark Web from Custom Tools.
-
-Read the introductory guidance, browse the educational sections, and choose a resource to learn more.
-
-The application provides explanations and links, but does not automatically anonymize normal browser traffic.
-
-**A standard Chrome or Edge tab cannot access `.onion` services without an appropriate Tor-compatible setup.**
-
-Users are responsible for following applicable laws and avoiding malicious or illegal online resources.
-
----
-
-## 5. GS Antisensorship
-
-**Category: Internet Privacy / Network Education**
-
-GS Antisensorship helps users understand how internet filtering, censorship, proxies, and VPN technologies work.
-
-It is primarily an educational workbench with optional user-controlled networking functions.
-
-### Features
-
-- Proxy education
-- VPN concepts
-- Internet filtering explanations
-- HTTP and SOCKS proxy information
-- Saved proxy profiles
-- Optional proxy connection testing
-- Setup guidance
+- Tor education
 - Privacy resources
-- Opt-in proxy-browser launching
+- Dark web navigation guidance
+- Online security awareness
+- Responsible browsing information
 
-### How to Use
+**Understand the hidden layers of the internet.**
 
-Open GS Antisensorship and select the topic or tool you want to explore.
+### 05 — GS Anti-Censorship
 
-You can read the guidance, review available settings, and use supported connection tests where appropriate.
+An educational privacy workstation designed to help users understand internet restrictions and alternative methods of accessing information.
 
-The application does not automatically change your entire computer's proxy configuration.
+Features:
 
-Some networking features require an active internet connection.
+- VPN education
+- Proxy resources
+- Internet restriction awareness
+- Connectivity alternatives
+- Privacy guidance
+- Offline reference information
 
-A proxy or VPN cannot restore connectivity when the underlying network is completely unavailable.
+**Information should remain accessible.**
 
----
+### 06 — GS Crypto Lab
 
-## 6. GS Crypto Lab
+An educational cryptography workstation designed to help users explore encoding, decoding and classical cryptographic techniques.
 
-**Category: Cryptography / Encoding / Education**
+Features:
 
-GS Crypto Lab provides a local environment for learning about common encoding methods, hashing, and cryptographic operations.
+- Encoding and decoding
+- Classical ciphers
+- Vigenère cipher
+- Text transformation
+- Cryptography education
 
-### Features
+Classical ciphers are provided for educational purposes and should not be relied upon for modern secure communications.
 
-- Base64 encoding and decoding
-- Hexadecimal conversion
-- URL encoding
-- ROT13
-- Caesar cipher
-- Hashing
-- HMAC
-- Format inspection
-- AES-256-GCM encryption and decryption
+**Explore the science of hidden information.**
 
-### How to Use
+### 07 — GS BlackOut
 
-1. Launch GS Crypto Lab.
-2. Select the desired operation.
-3. Enter your test text or supported input.
-4. Run the operation.
-5. Review the output.
+A centralized privacy utility designed to manage supported communication interfaces and privacy-sensitive hardware.
 
-GS Crypto Lab can be useful for students, developers, and anyone interested in understanding cryptographic concepts.
-
-**Encoding is not the same thing as encryption.** Some historical algorithms and transformations are included for educational purposes rather than modern security.
-
-Protect sensitive passwords and keys, and independently verify results before using them for important security decisions.
-
----
-
-## 7. GS Blackout
-
-**Category: Device Privacy / Windows Controls**
-
-GS Blackout is a Windows privacy utility that can help users disable and restore supported communication and input devices.
-
-### Supported Control Categories
+Supported controls may include:
 
 - Wi-Fi
 - Bluetooth
-- Supported network interfaces
-- Cameras
-- Microphones
+- Camera
+- Microphone
+- Communication interface management
 
-### How to Use
+Available functionality depends on hardware compatibility and Windows permissions.
 
-Launch GS Blackout and review the available controls.
+**Take control of your digital exposure.**
 
-Choose the devices or interfaces you want to disable, then deliberately activate the relevant control.
+### 08 — GS NullOut
 
-Use the restore controls when you are ready to re-enable them.
+An inactivity-based shutdown utility designed to help manage unattended computer sessions.
 
-**Warning:** Disabling a network interface may immediately disconnect the computer from Wi-Fi, a local network, or a remote session.
+Features:
 
-Some operations require administrator permissions, supported drivers, or hardware-specific capabilities.
+- Configurable inactivity monitoring
+- Automatic shutdown countdown
+- Manual controls
+- Background operation
+- Supported keyboard activation
 
-Do not disable devices unless you understand how to restore them.
+Save important work before enabling automatic shutdown functionality.
+
+**Control what happens when you walk away.**
+
+### 09 — GS OSINT Suite
+
+An open-source intelligence workstation designed for legitimate research, digital investigations and authorized security assessments.
+
+Features:
+
+- Domain reconnaissance
+- Threat intelligence
+- Image forensics
+- Email header analysis
+- Investigation link mapping
+- Evidence report generation
+
+**Turn publicly available information into actionable intelligence.**
+
+### 10 — GS Spectrum Scanner
+
+A wireless environment monitoring utility designed to identify observable wireless devices and networks using supported computer hardware.
+
+Features:
+
+- Wi-Fi discovery
+- Bluetooth discovery
+- Wireless device information
+- Adjustable scanning intervals
+- Wireless environment visualization
+
+Scanning capabilities depend on supported wireless adapters, drivers and operating system permissions.
+
+**See more of the wireless environment around you.**
+
+### 11 — GS Local Chat
+
+A local network communication application that allows compatible GhostStrats users to communicate across devices connected to the same network.
+
+Features:
+
+- Local network messaging
+- Automatic network discovery
+- Manual host connection
+- Default general communication channel
+- Temporary communication sessions
+
+The default room code is public. Communications should not be considered confidential or end-to-end encrypted. Use on trusted networks.
+
+**Communicate locally without relying on external messaging platforms.**
+
+### 12 — GS Network View
+
+A network visibility utility designed to help users better understand their local network environment.
+
+**Improve awareness of your local infrastructure.**
+
+### 13 — GS Ransomware Awareness
+
+An educational simulation designed to demonstrate ransomware-related security concepts and promote cybersecurity awareness.
+
+This application is an awareness simulation, not actual ransomware.
+
+**Understanding a threat is an important part of defending against it.**
+
+### 14 — GS BSOD Simulator
+
+An educational visual simulation of a Windows Blue Screen of Death.
+
+This tool simulates the appearance of a system crash without intentionally causing a real Windows system crash.
+
+**Explore system failure scenarios in a simulated environment.**
+
+### 15 — GS Sentinel Workstation (Beta)
+
+An integrated defensive cybersecurity and digital forensics workstation designed to provide a centralized environment for security analysis and investigations.
+
+Features:
+
+- Defensive security assessment
+- Digital forensics utilities
+- Investigation resources
+- Security analysis modules
+- Evidence and report functionality
+- Offline demonstrations
+- Custom workstation backgrounds
+
+GS Sentinel is currently in beta and will continue to evolve with community feedback.
+
+**A unified workstation for defensive cybersecurity and digital investigations.**
+
+### 16 — GS Local AI (Beta) — NEW
+
+A locally operated artificial intelligence terminal powered by Ollama.
+
+GS Local AI provides a streamlined AI experience with guided installation, performance options and original white GhostStrats eyes branding.
+
+#### Knowledge Modes
+
+- General knowledge
+- Survival and emergency preparedness
+- Defensive cybersecurity
+- Biblical knowledge and scripture
+
+#### Features
+
+- Guided AI engine installation
+- Local AI model downloads
+- Streaming AI responses
+- Terminal-style interface
+- Configurable performance profiles
+- Offline reference library
+- Optional King James Bible download
+- Supported text document attachments
+- Local AI processing
+- Improved application shutdown
+- AI engine resource management
+
+Once the required engine and models are installed, supported AI functionality can operate without an internet connection.
+
+No paid AI subscription or cloud API key is required.
+
+AI performance depends on processor speed, available memory, GPU capabilities and the selected model.
+
+AI-generated information may be inaccurate and should always be independently verified, particularly when dealing with emergencies, cybersecurity or other important decisions.
+
+**Artificial intelligence under your control.**
+
+### 17 — GS Password Manager (Beta) — NEW
+
+A simple, privacy-focused password management application designed around encrypted local storage.
+
+Features:
+
+- AES-256-GCM authenticated encryption
+- Master password protection
+- PBKDF2-HMAC-SHA256 key derivation
+- 600,000 key derivation iterations
+- Secure random password generation
+- Searchable account collection
+- Add, edit and delete account entries
+- Password reveal and copy controls
+- Automatic inactivity locking
+- Encrypted vault import and export
+- Offline operation
+
+Password vaults are stored locally in user-controlled encrypted files.
+
+There is no cloud account requirement or master password recovery service.
+
+Always save and back up your encrypted vault. Losing your master password may result in permanent loss of access to your stored credentials.
+
+This application is currently in beta and has not undergone an independent security audit. Test with noncritical credentials before relying on it for important accounts.
+
+**Your passwords. Your vault. Your control.**
+
+### 18 — GS War Drive Trophy Room (Beta) — NEW
+
+A visual collection and statistical analysis workstation designed for previously recorded war-driving observations.
+
+Import compatible wireless observation files, build your collection, track discoveries and unlock milestones through a futuristic tactical GhostStrats interface.
+
+#### File Support
+
+- WiGLE CSV files
+- Compatible CSV files
+- Compatible JSON files
+- Saved Trophy Room collections
+
+#### Collection Features
+
+- Cumulative unique identifier counting
+- Automatic duplicate detection
+- Wi-Fi network categorization
+- Bluetooth LE categorization
+- Bluetooth Classic categorization
+- Other supported wireless identifier categories
+- Collection import and export
+- Offline file processing
+
+#### Tactical HUD
+
+- Eight collection statistics
+- Category donut charts
+- Category bar graphs
+- Collection growth timeline
+- New discoveries versus duplicates
+- Upload history
+- Largest recorded upload
+- Interactive Demo mode
+- Unlockable trophy milestones
+
+#### Trophy Milestones
+
+| Milestone | Unique Discoveries |
+|---|---:|
+| First Collection | 100 |
+| Explorer | 500 |
+| Recon | 1,000 |
+| Advanced Recon | 5,000 |
+| Elite Collection | 10,000 |
+| Legendary Collection | 50,000 |
+
+Previously counted identifiers are excluded from future uploads to the same saved collection.
+
+Saved collections retain pseudonymous fingerprints and aggregate statistics rather than raw device addresses, SSIDs or GPS coordinates.
+
+Randomized wireless addresses and devices with multiple radios may affect totals. Counts represent unique observed identifiers rather than guaranteed distinct physical devices.
+
+The Trophy Room analyzes previously collected files and does not perform live wireless scanning.
+
+**Every discovery adds to your collection.**
 
 ---
 
-## 8. GS Null Out
+## GhostStrats Desktop Experience
 
-**Category: Windows Shutdown / Inactivity Management**
+The original GhostStrats desktop interface has been preserved.
 
-GS Null Out is a Windows utility designed around optional inactivity-based shutdown behavior.
+### Desktop Features
 
-It can help users configure an automatic shutdown after a period of inactivity.
+- Original GhostStrats eyes branding
+- Black and deep-purple interface
+- Original desktop background
+- Customizable themes
+- Community themes
+- Original navigation and shortcuts
+- GS Script Editor
+- GS Script Guide
+- GS HID Script Builder
+- Script Converter
+- My Scripts
+- Quick Launcher
+- Custom Tools
+- System Monitoring
+- Main Go Engine
+- HID Go Engine
+- Storage monitoring
+- Hardware visualization
+- Application logs
+- Hidden Easter eggs
 
-### Features
-
-- Inactivity monitoring
-- Countdown display
-- Shutdown configuration
-- Cancellation controls
-- Manual activation
-- Supported keyboard shortcut
-
-The shortcut includes tapping **G** and then holding **S** for approximately three seconds when the corresponding feature is enabled.
-
-### How to Use
-
-Launch GS Null Out, review the settings, and enable the monitoring behavior you want.
-
-When activated, the application monitors the configured inactivity conditions and can initiate a shutdown after the relevant countdown.
-
-Save your work before enabling shutdown features.
-
-A real Windows shutdown can close applications and interrupt ongoing tasks.
-
----
-
-## 9. GS OSINT
-
-**Category: Open-Source Intelligence / Research**
-
-GS OSINT provides tools and references for investigating publicly available information.
-
-OSINT stands for Open-Source Intelligence.
-
-It involves collecting, organizing, and reviewing information from sources that are publicly accessible.
-
-### Features
-
-- Domain research
-- IP-related research
-- Public-source lookup resources
-- Image metadata inspection
-- Topic and identity research links
-- Investigation notes
-- Local case organization
-- Source tracking
-
-### How to Use
-
-Open GS OSINT and select the desired research category.
-
-Enter the appropriate public information, review the available results, and document relevant sources.
-
-External research links may open their respective websites.
-
-The tool is intended for lawful research and defensive investigations.
-
-It is not intended to bypass private accounts, unauthorized access restrictions, or other security controls.
+The experimental desktop redesigns are not included in this release. The original interface remains the foundation of GhostStrats Multi Tool.
 
 ---
 
-## 10. GS Spectrum Scanner
+## Custom Tools Interface Improvements
 
-**Category: Wireless Networking / Wi-Fi / Bluetooth**
+The Custom Tools page has been redesigned to provide a cleaner, more consistent and professional experience.
 
-GS Spectrum Scanner is designed to discover and inspect nearby wireless devices and networks using supported Windows hardware.
+Changes include:
 
-### Features
+- All 18 integrated tools displayed in evenly sized cards.
+- Responsive layout for different screen sizes.
+- Clear application titles and descriptions.
+- Dedicated Launch buttons.
+- Removed oversized illustrations.
+- Removed unnecessary Stop buttons.
+- Improved organization and accessibility.
 
-- Wi-Fi network discovery
-- Bluetooth device discovery
-- Available signal information
-- Device inspection
-- Network and device filtering
-- Wireless inventory export
-
-### How to Use
-
-Launch GS Spectrum Scanner and start the relevant discovery function.
-
-Review the detected information and use available filters to organize the results.
-
-Results depend on Windows permissions, installed drivers, adapter capabilities, and the surrounding radio environment.
-
-The scanner may not detect every wireless device or every signal.
-
-Use it only for authorized wireless assessment and learning.
+The original main dashboard and left-side navigation remain unchanged.
 
 ---
 
-## 11. GS Local Chat
+## Main Go Engine and HID Go Engine
 
-**Category: Local Networking / Communication**
+GhostStrats Multi Tool utilizes separate Go-based engines to support its core functionality and supported script-related operations.
 
-GS Local Chat is a lightweight communication application that allows compatible computers to exchange messages over a reachable local network.
+### Main Go Engine
 
-It does not require a cloud messaging account or external chat server.
+Supports the main application interface, local services, application management and core functionality.
 
-The application supports Windows and has a separate Linux Mint edition.
+### HID Go Engine
 
-Its default channel is:
+Supports compatible script-related functionality and supported keyboard and mouse automation operations.
 
-**#general**
+Go is a compiled programming language that allows applications to operate without requiring users to install a separate programming environment.
 
-All compatible installations share the same room identifier:
-
-`GS-GENERAL-LAN`
-
-### Features
-
-- Local-network communication
-- Shared General channel
-- Windows and Linux Mint compatibility
-- Automatic LAN host discovery
-- Join Host by IP
-- Browser-based interface
-- User-selected callsigns
-- Connected-user display
-- Clear All Messages
-- Temporary in-memory messages
-
-The room code is a public identifier, not a private password.
-
-A matching room code does not automatically connect two independently hosted rooms.
-
-All users must connect to the same host computer.
-
-### Full Setup Guide
-
-See the dedicated GS Local Chat instructions below.
+Both original compiled engines are retained in this release.
 
 ---
 
-## 12. GS Network View
+## GS Script Editor and Automation
 
-**Category: Network Visualization / Diagnostics**
+GhostStrats includes a dedicated scripting environment for learning, creating and managing supported scripts.
 
-GS Network View is a bundled network-visualization and diagnostics utility.
+Features:
 
-It provides a separate environment for examining supported network information.
+- GS Script Editor
+- Script saving and management
+- Script previews
+- GS Script Guide
+- HID Script Builder
+- Script conversion
+- Supported standalone executable creation
+- Quick Launcher
 
-Launch it from Custom Tools and review the information made available by the application.
+Only execute scripts you understand and trust.
 
-Its capabilities may vary depending on Windows configuration and available interfaces.
-
-This is a legacy companion tool, and complete original source coverage is not available for its bundled executable.
-
----
-
-## 13. GS Ransomware Awareness
-
-**Category: Cybersecurity Education / Simulation**
-
-GS Ransomware Awareness is an educational visual simulation intended to demonstrate how disruptive a ransomware incident can appear.
-
-It is designed for training and awareness rather than performing a real ransomware attack.
-
-### Features
-
-- Visual ransomware-themed demonstration
-- Educational warning screens
-- Cybersecurity-awareness experience
-- Prevention and recovery information
-
-The demonstration does not intentionally encrypt, delete, or lock the user's actual files.
-
-It may display a fullscreen visual experience.
-
-**Press Esc to exit the demonstration.**
-
-Always use simulations in environments where participants understand what is being demonstrated.
+Automation functionality should only be used on computers and systems you own or have explicit permission to operate.
 
 ---
 
-## 14. GS BSOD Simulator
+## Final Stability and Integration Update
 
-**Category: Windows Education / Visual Simulation**
+This release includes several improvements addressing application lifecycle management, installation reliability and resource usage.
 
-GS BSOD Simulator recreates the appearance of Windows blue-screen error displays for demonstrations and educational purposes.
+### Application Shutdown
 
-### Features
+- Improved graceful application shutdown.
+- Browser-session monitoring.
+- Browser tab and window closure detection.
+- Session timeout protection.
+- Duplicate-instance prevention.
+- Improved process management.
+- Local HTTP service cleanup.
+- Internal companion process supervision.
+- Improved shutdown handling when the main desktop process exits.
 
-- Visual blue-screen reproductions
-- Classic and custom display styles
-- Demonstration environment
-- Exit controls
+GS Local AI, GS Password Manager and GS War Drive Trophy Room are managed through an internal process supervisor.
 
-The simulator is not designed to intentionally crash Windows.
+When browser closure is detected, the local companion application is designed to shut down after a short grace period unless its session reconnects.
 
-**Press Esc to exit.**
+A five-minute inactivity watchdog provides fallback cleanup if a browser-close signal is not received.
+
+Using the application's Exit control remains the recommended method for predictable shutdown.
+
+### GS Local AI Stability
+
+- Improved Ollama engine lifecycle management.
+- Windows process-tree ownership.
+- Cancellation of active AI requests.
+- Model download cancellation.
+- Improved interrupted setup handling.
+- Improved temporary-file management.
+- Downloaded reference data validation.
+- Preservation of existing AI models.
+- Protection of unrelated Ollama processes.
+- Improved shutdown when the main Multi Tool exits.
+
+GS Local AI is designed to stop the AI engine processes it starts without indiscriminately terminating unrelated Ollama services.
+
+An independently installed Ollama service may continue running and may appear separately in Windows Installed Apps.
+
+### GS Password Manager Stability
+
+- Improved automatic inactivity locking.
+- Clearing displayed credentials when locking.
+- Master password input cleanup.
+- Unsaved-change warnings.
+- Improved browser-close handling.
+- Duplicate-instance protection.
+- Improved application shutdown management.
+
+Always save encrypted vaults before closing the application.
+
+### GS War Drive Trophy Room Stability
+
+- Improved duplicate-only upload handling.
+- Collection history restoration.
+- Compatibility with older saved collections.
+- Separation of demonstration and real collection data.
+- Unsaved collection warnings.
+- Improved application lifecycle management.
+- Improved browser-session cleanup.
+
+Upload history from older collection formats cannot be reconstructed if it was not previously saved.
 
 ---
 
-# GS Local Chat — Complete Windows and Linux Guide
+## Installer and Windows Integration Improvements
 
-GS Local Chat deserves its own explanation because it can connect multiple computers together through a local network.
+The installer has received several corrections throughout development.
 
-The purpose is straightforward:
+### Installation Improvements
 
-**Allow computers on the same reachable local network to communicate without relying on an external chat service.**
+- Unified GhostStrats Multi Tool installation structure.
+- Single intended GhostStrats uninstall registration.
+- New local tools installed inside the main application folder.
+- Improved companion application launch registration.
+- Improved upgrade handling.
+- Duplicate installer protection.
+- Companion executable integrity verification.
+- SHA-256 payload validation.
+- Running application checks.
+- Improved backup and rollback handling.
+- Preservation of existing user data.
+- Installation logging.
+- Improved error handling.
 
-## What You Need
+### Installer Interface Corrections
 
-- Two or more compatible computers
-- A shared, reachable local network
-- GS Local Chat installed or available on each system
-- A modern web browser
+- Removed unnecessary Yes/No installation prompts.
+- Removed redundant installation completion messages.
+- Corrected the completion dialog associated with the unwanted full-screen white window.
+- Preserved the original setup wizard when required.
+- Removed experimental installer labels from official release filenames.
 
-Supported networking arrangements may include Wi-Fi, Ethernet, or a compatible phone hotspot.
+### Windows Registration Corrections
 
-The computers need to be able to communicate directly across that network.
+- Improved recognition of existing GhostStrats installations.
+- Improved recognition of previously registered GhostStrats launchers.
+- Corrected launch identifier conflict handling.
+- Added automatic fallback identifiers when existing registrations cannot safely be reused.
+- Protected unrelated application registrations.
+- Improved migration from previous Local Tools installations.
 
-## Windows Setup
-
-1. Launch GhostStrats Multi Tool.
-2. Open Custom Tools.
-3. Find GS Local Chat.
-4. Click **Open Chat**.
-5. Allow the local chat interface to open in your browser.
-6. Enter your preferred callsign.
-7. Connect to the General channel.
-
-## Linux Mint Setup
-
-Install the standalone GS Local Chat package for Linux Mint.
-
-Launch the application from your Linux desktop environment.
-
-The Linux version uses the same General room identifier as the Windows version.
-
-## General Channel Settings
-
-**Channel:** `#general`
-
-**Room code:** `GS-GENERAL-LAN`
-
-**Default chat port:** `8765/TCP`
-
-**Discovery port:** `8766/UDP`
-
-The application attempts to discover an existing host on the local network.
-
-If no reachable host is discovered, a computer may start its own General room.
-
-## Connecting Windows to Linux
-
-Suppose Linux is hosting the chat and its local address is:
-
-`172.20.10.7`
-
-On Windows:
-
-1. Open GS Local Chat.
-2. Select **Join Host by IP**.
-3. Enter `172.20.10.7`.
-4. Connect to that host.
-5. Enter your callsign.
-6. Start messaging.
-
-Alternatively, open the Linux host's LAN address directly in your browser:
-
-`http://172.20.10.7:8765/?key=GS-GENERAL-LAN`
-
-This is an example address. Your computer's actual local IP address may be different.
-
-### Understanding 127.0.0.1
-
-You may see a browser address such as:
-
-`http://127.0.0.1:8765`
-
-That address refers to the computer you are currently using.
-
-It does not automatically refer to the other computer on your network.
-
-If Windows and Linux are both hosting independent rooms, they can both display Connected while showing different messages.
-
-To communicate, one computer must join the other computer's actual LAN address.
-
-## Automatic Host Discovery
-
-GS Local Chat attempts to locate an existing General room automatically.
-
-This can work when the network permits the necessary local discovery traffic.
-
-However, certain routers, firewalls, and phone hotspots may block discovery broadcasts.
-
-When discovery does not work, use **Join Host by IP**.
-
-## Sending Messages
-
-Once connected:
-
-1. Enter your callsign.
-2. Type a message.
-3. Click Send.
-4. Connected participants in the same room receive the message.
-
-## Clearing Messages
-
-GS Local Chat includes a **Clear All Messages** function.
-
-Selecting it prompts for confirmation and clears the current room's shared message history.
-
-Messages are stored in the host application's memory rather than a persistent cloud database.
-
-History is cleared when the host stops. The current implementation also clears room history after the last participant disconnects.
-
-Closing one participant's browser tab does not necessarily erase the conversation while other participants remain connected.
-
-## Privacy and Security
-
-GS Local Chat is intended for trusted local-network communication.
-
-It does not provide end-to-end encryption.
-
-Communication currently uses HTTP.
-
-The universal General room code is not a secret password.
-
-**Do not send passwords, private encryption keys, financial information, or other highly sensitive data through GS Local Chat.**
-
-If you require confidential communication, use a properly secured and encrypted messaging system.
+These changes are intended to provide a more unified installation experience without requiring users to manually edit the Windows registry.
 
 ---
 
-# Browser Tabs and Tool Management
+## System Requirements
 
-GhostStrats Multi Tool uses a unified approach to launching compatible tools.
+| Requirement | Specification |
+|---|---|
+| Operating System | Windows 10 / Windows 11 |
+| Architecture | 64-bit x64 |
+| Browser | Modern web browser |
+| Processor | Compatible x64 processor |
+| Storage | Sufficient space for applications and optional AI models |
+| Internet | Required for online intelligence and initial dependency downloads |
+| Python | Not required |
 
-Browser-based utilities are designed to open as tabs alongside the main dashboard, while supported Windows-native utilities retain their own application windows.
+Additional requirements may apply to individual tools.
 
-This helps keep the main interface available while switching between tools.
+Wireless scanning capabilities depend on compatible hardware and drivers.
 
-Some applications run their own background processes.
-
-Closing a browser tab does not always stop the underlying process.
-
-Use **Stop**, **Exit**, or the appropriate shutdown action when available.
-
-Some external destinations, privacy browsers, and native utilities may still require separate windows.
-
----
-
-# Themes and Personalization
-
-GhostStrats Multi Tool uses a dark tactical visual style.
-
-The default design combines:
-
-- Black
-- Charcoal gray
-- Deep purple
-- Holographic-style graphics
-- GhostStrats eyes branding
-- Live status displays
-
-The application includes theme and appearance options, including community visual themes.
-
-Appearance settings allow supported elements of the desktop interface to be customized.
-
-The dashboard is designed primarily for Windows desktop displays, and appearance can vary with screen resolution and browser zoom.
+Local AI performance depends heavily on available RAM, processor performance, GPU capabilities and selected model size.
 
 ---
 
-# Application Storage and Saved Files
+## Installation Instructions
 
-GhostStrats Multi Tool keeps its working files separate from its installed program files.
+1. Download the latest GhostStrats Multi Tool Windows installer from the release section.
+2. Extract the Windows ZIP if downloading the compressed release package.
+3. Back up important scripts, password vaults and Trophy Room collections.
+4. Close all running GhostStrats applications.
+5. Run `GhostStrats-Multi-Tool-Installer.exe`.
+6. Complete the setup process if the installation wizard appears.
+7. Launch GhostStrats Multi Tool from your desktop or Windows Start Menu.
+8. Open Custom Tools to access all 18 integrated applications.
 
-### Program Location
+Your browser may request permission to launch certain locally installed GhostStrats companion tools.
 
-`%LOCALAPPDATA%\Programs\GhostStrats\Multi Tool`
-
-### Workspace Location
-
-`%LOCALAPPDATA%\GhostStrats\MultiTool`
-
-The workspace may contain:
-
-- Saved scripts
-- Application settings
-- Custom themes
-- Prepared companion applications
-- Local working files
-- Logs
-- Other application data
-
-The installer and uninstaller are designed to preserve this workspace during normal updates and removal.
-
-Back up important files before making major changes or reinstalling.
+GS Local AI includes its own guided setup process. The Multi Tool installer does not automatically download AI models.
 
 ---
 
-# Troubleshooting
+## Updating From Previous Versions
 
-## Dashboard Shows Offline
+The latest installer is designed to update an existing compatible GhostStrats Multi Tool installation.
 
-An offline indicator may mean the local application service has not started, has disconnected, or is temporarily unavailable.
+You should not normally need to uninstall your previous version before updating.
 
-Close the running application and reopen it.
+Before updating:
 
-If the problem continues, inspect Logs and the desktop startup diagnostic file.
+- Save your important scripts.
+- Save and back up encrypted password vaults.
+- Save Trophy Room collections.
+- Close all running GhostStrats applications.
+- Retain a copy of your previous working installer.
 
-## Application Says Already Running
-
-A previous application process may still be closing.
-
-Allow it to exit before launching another copy.
-
-Avoid running multiple instances of the same local service unnecessarily.
-
-## GS Script Executable Does Not Work
-
-Verify that Prepare Executable completed successfully.
-
-Check that the saved EXE is not empty.
-
-Test with a harmless example script before using more complex instructions.
-
-## GS Local Chat Does Not Connect
-
-Check that both devices are on the same reachable network.
-
-Confirm which computer is hosting the room.
-
-Use Join Host by IP if automatic discovery fails.
-
-Check host firewall permissions on a trusted network.
-
-## Windows and Linux Show Different Messages
-
-The two machines may be hosting independent rooms.
-
-Use the actual LAN address of one host to connect the other computer.
-
-Both must use the same host to share a conversation.
-
-## A Tool Opens in the Wrong Window
-
-Compatible browser-based tools are designed to open through the unified tab launcher.
-
-Some native or specialized tools may still open their own Windows interfaces.
-
-## Old Interface Appears After Updating
-
-Close all running instances.
-
-Reopen the application from the updated desktop shortcut.
-
-Refresh the browser with **Ctrl + Shift + R** if necessary.
-
-If the chat is hosted by Linux, update the Linux host to change the interface served to connected clients.
+Existing AI models and separately stored user data are intended to remain intact.
 
 ---
 
-# Source Code and Development
+## Release Downloads
 
-The GhostStrats Multi Tool source package contains available application code and development resources.
+The official V1.2 release includes:
 
-These include:
+| File | Description |
+|---|---|
+| `GhostStrats-Multi-Tool-Windows.zip` | Compressed Windows release package |
+| `GhostStrats-Multi-Tool-Installer.exe` | Standalone Windows installer |
+| `GhostStrats-Multi-Tool-Source.zip` | Updated source, integration code and testing resources |
+| `Release-Notes.md` | Cumulative release and patch notes |
+| `SHA256SUMS.txt` | File integrity verification |
 
-- Go-based desktop launcher source
-- Windows support files
-- Dashboard HTML, CSS, and JavaScript
-- UI assets
-- Available companion-tool source trees
-- Installer source
-- Uninstaller source
-- Windows build scripts
-
-### Building From Source
-
-The current development package uses Go 1.23 or newer and requires Python 3 with NumPy for parts of the Windows packaging process.
-
-The source ZIP includes a Windows build script.
-
-Users downloading the finished Windows installer do not need to install Go or Python.
-
-### Important Source Transparency
-
-Some older GhostStrats tools and engine components remain distributed as precompiled executables because matching original source is not available in the current package.
-
-Related source trees are available for several companion tools, but not every included binary has been proven reproducible from those sources.
-
-The release should not be described as completely independently audited or fully source-reproducible.
-
-Source availability also does not automatically establish a software redistribution or modification license.
-
-Applicable licensing terms should be published separately.
+Download the release files from the official GhostStrats distribution channels.
 
 ---
 
-# Responsible Use
+## Source Code and Transparency
 
-GhostStrats Multi Tool is intended for educational, defensive, research, privacy, and preparedness purposes.
+GhostStrats is committed to improving transparency and making its development resources accessible to the community.
 
-Some utilities demonstrate cybersecurity scenarios.
+The accompanying source package contains:
 
-Other tools can make real changes to a Windows computer, including network-device controls and shutdown actions.
+- Updated companion application source code
+- GS Local AI source
+- GS Password Manager source
+- GS War Drive Trophy Room source
+- Installer integration code
+- Interface modifications
+- Process supervision code
+- Windows registration corrections
+- Automated testing resources
 
-Use these capabilities carefully.
+Some original legacy engines and companion applications are retained as precompiled binaries because their complete corresponding source code is unavailable in the current release package.
 
-Wireless observations, intelligence results, and public-source information may be incomplete or inaccurate.
+The current source package should therefore not be represented as a completely source-reproducible build of every original component.
 
-GhostStrats Multi Tool is not a certified forensic system, guaranteed threat detector, or replacement for official emergency services.
-
-**Operate only on systems you own or are authorized to test.**
-
-Users are responsible for complying with applicable laws and respecting the privacy and security of others.
-
----
-
-# Future Development
-
-GhostStrats Multi Tool started as a software-based HID utility and has grown into an entire desktop toolkit.
-
-I plan to keep improving its reliability, interface, tool integration, and documentation.
-
-A complete Linux desktop edition remains a future goal.
-
-In the meantime, I want to continue improving the Windows application and making the included tools more useful and accessible.
-
-Community feedback is an important part of this project.
-
-If you find a bug, identify something that could work better, or have an idea for a new educational feature, your feedback is appreciated.
+Third-party components and AI models may have their own independent licensing requirements.
 
 ---
 
-# Final Words
+## Privacy Philosophy
 
-GS USB Runner was the beginning.
+GhostStrats is built around the principle that users should have greater control over their software, information and digital environment.
 
-GhostStrats Multi Tool is the next chapter.
+Where practical, GhostStrats prioritizes:
 
-What began as a small HID scripting project eventually became something much larger, and despite the setbacks along the way, I am proud of how far it has come.
+- Local processing
+- Offline functionality
+- Minimal data retention
+- User-controlled storage
+- No mandatory cloud accounts
+- No mandatory paid subscriptions
+- Accessible security education
+- Transparent application behavior
 
-I wanted to create something useful, make it available for free, and give something back to the people who have supported the project.
+Some tools require an internet connection to retrieve public intelligence, install dependencies or access external resources.
 
-If even one of these tools helps somebody learn a new skill, understand a cybersecurity concept, prepare for an emergency, or build something of their own, then the work has been worth it.
+Local processing does not guarantee complete anonymity or the absence of operating system, browser or memory traces.
 
-Thank you for being part of the GhostStrats community.
+---
 
-**GhostStrats**
+## Testing and Development Status
 
-**Safety is an Illusion.**
+Development verification has included:
+
+- Windows x64 cross-compilation
+- Go unit testing
+- JavaScript syntax validation
+- Local HTTP service testing
+- AI request cancellation testing
+- Simulated AI child-process cleanup
+- Browser-session watchdog testing
+- Unrelated process preservation testing
+- Password encryption testing
+- Encrypted vault tamper detection
+- Wireless identifier deduplication testing
+- Trophy Room collection compatibility testing
+- Installer payload integrity verification
+- Original application asset verification
+- Windows launch registration selection testing
+- SHA-256 checksum verification
+- Release archive integrity verification
+
+The applications and installer remain unsigned.
+
+Full Windows runtime verification of the final registration-fix build, hardware compatibility, real Ollama operation and Windows-specific process-tree management remain subject to further testing.
+
+The original legacy compiled engines have been preserved rather than independently rebuilt or fully audited.
+
+Community feedback is welcome and will continue to influence future improvements.
+---
+
+## Responsible Use and Disclaimer
+
+GhostStrats Multi Tool is intended for:
+
+- Cybersecurity education
+- Defensive cybersecurity
+- Authorized security assessments
+- Digital forensics
+- Legitimate intelligence gathering
+- Privacy education
+- Emergency preparedness
+- Personal research
+- Software automation education
+
+Only use security and reconnaissance tools on systems and networks you own or have explicit authorization to assess.
+
+Users are responsible for complying with applicable laws, respecting privacy rights and obtaining appropriate permissions.
+
+GhostStrats Multi Tool is provided as-is, without guarantees regarding accuracy, reliability, compatibility or suitability for a particular purpose.
+
+Always maintain backups of important information.
+
+---
+
+## Official GhostStrats Links
+
+**GitHub**
+
+https://github.com/GhostStratsProjects/GhostStrats-Multi-Tool---Windows-Desktop-APP
+
+**GitLab**
+
+https://gitlab.com/GhostStrats
+
+**TikTok**
+
+https://www.tiktok.com/@ghoststrats
+
+Follow the official GhostStrats channels for announcements, software releases, educational content and community updates.
+
+---
+
+## About GhostStrats
+
+GhostStrats is an independent project focused on developing accessible software for cybersecurity, intelligence, privacy, digital forensics and preparedness.
+
+My goal is to continue developing useful applications, improving existing tools and making them available to the community without placing essential functionality behind paid subscriptions.
+
+What originally started as GS USB Runner has evolved into a centralized desktop workstation containing 18 integrated tools, dedicated intelligence resources, defensive cybersecurity applications and locally operated AI capabilities.
+
+This project will continue to evolve through experimentation, community feedback and a commitment to building useful software.
+
+Thank you to everyone who continues to support GhostStrats.
+
+**18 integrated tools. One application. Free for the community.**
+
+---
+
+# GHOSTSTRATS
+
+## SAFETY IS AN ILLUSION.
